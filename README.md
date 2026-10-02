@@ -2,9 +2,6 @@
 
 An end-to-end data analytics project analyzing customer churn for a credit card company, combining SQL exploration, Python, and a dashboard for business stakeholders.
 
-## Project Overview
-This project analyses customer behaviour to identify factors associated with credit card customer churn and develops a machine learning model to predict potential churn.
-
 ##  Business Problem
 Customer attrition can negatively affect revenue and customer relationships. The project investigates behavioural and demographic factors associated with churn.
 ##  Project Overview
