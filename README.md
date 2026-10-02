@@ -2,21 +2,37 @@
 
 An end-to-end data analytics project analyzing customer churn for a credit card company, combining SQL exploration, Python-based EDA, and a dashboard for business stakeholders.
 
-## 📌 Project Overview
+##  Project Overview
 - Analyze historical customer data to identify churn drivers
 - Build SQL queries for segmentation and retention metrics
 - Perform exploratory data analysis (EDA) in Python
 - Visualize KPIs in an interactive dashboard
 
-## 📂 Project Structure
+##  Project Structure
 - `data/` – Raw and processed datasets
 - `notebooks/` – Jupyter notebooks for EDA and modeling
 - `sql/` – SQL scripts for churn analysis
 - `dashboard/` – Dashboard screenshots & assets
 - `models/` – ML models for churn prediction
 
-## 🛠️ Tech Stack
-Python • SQL • Pandas  • Power BI
+##  Tech Stack
+Python • NumPy • Pandas  • SQL • PostgresSQL  • Power BI • Github  
 
-## 🚀 Getting Started
-pip install -r requirements.txt
+##  Methodology
+Data Collection
+       ↓
+Data Cleaning
+       ↓
+Exploratory Data Analysis
+       ↓
+SQL Analysis
+       ↓
+Power BI Visualization
+       ↓
+Machine Learning
+       ↓
+Business Recommendations
+
+##  Key Findings
+
+##  Recommendations
