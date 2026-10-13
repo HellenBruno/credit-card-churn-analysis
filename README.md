@@ -37,7 +37,7 @@ Business Recommendations
 
 ##  Key Findings
 This analysis examined 10,127 credit card customers to understand customer attrition patterns and identify customer behaviours associated with churn.
-# 1. Customer Attrition Rate
+ 1. Customer Attrition Rate
 
 The dataset contained 10,127 customers, of whom 1,627 were classified as attrited customers and 8,500 as existing customers. This corresponds to an overall attrition rate of 16.07%, while 83.93% of customers remained active.
 
