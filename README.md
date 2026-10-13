@@ -43,13 +43,13 @@ The dataset contained 10,127 customers, of whom 1,627 were classified as attrite
 
 This finding indicates that customer attrition affected approximately one in six customers represented in the dataset, making customer retention an important area for further investigation.
 
-# 2. Inactivity and Customer Attrition
+ 2. Inactivity and Customer Attrition
 
 Attrited customers had an average of 2.69 inactive months, compared with 2.27 months among existing customers. This represents a difference of approximately 0.42 months.
 
 The difference suggests that greater inactivity is associated with customer attrition in this dataset. However, the analysis does not establish that inactivity directly causes customers to leave.
 
-# 3. Transaction Activity and Customer Attrition
+ 3. Transaction Activity and Customer Attrition
 
 Attrited customers recorded an average of 44.93 transactions, compared with 68.67 transactions among existing customers.
 
@@ -57,13 +57,13 @@ This is a difference of approximately 23.74 transactions, meaning attrited custo
 
 Among the variables examined in this project, transaction count showed a notable difference between the two customer groups. Transaction activity could therefore be a useful indicator to investigate when identifying customers who may be at risk of attrition.
 
-# 4. Attrition Across Income Categories
+ 4. Attrition Across Income Categories
 
 The highest observed attrition rate was among customers earning $120K or more, at 17.33%, followed closely by customers earning less than $40K, at 17.19%. Customers in the $60K–$80K income category had the lowest observed attrition rate, at 13.48%.
 
 The difference between the highest and lowest rates was approximately 3.85 percentage points. This indicates that attrition occurred across all income categories and that income alone should not be treated as a sufficient indicator of customer churn.
 
-# 5. Data Quality
+ 5. Data Quality
 
 The initial data-quality checks identified no missing values and no duplicate records among the 10,127 observations. After the cleaning step, the dataset retained 10,127 rows and 21 columns.
 
@@ -72,31 +72,31 @@ This provided a complete dataset for the descriptive analysis performed in this 
 ##  Recommendations
 Based on the findings, the following actions could help a bank investigate and improve customer retention.
 
-# 1. Monitor Declining Transaction Activity
+ 1. Monitor Declining Transaction Activity
 
 Develop a monitoring process to identify customers whose transaction frequency has declined relative to their previous behaviour. The bank could then investigate whether these customers need additional engagement, product information or support.
 
 The transaction-count difference observed in this analysis provides a reason to investigate this approach, but a separate evaluation would be needed to determine its effectiveness.
 
-# 2. Introduce Early Inactivity Alerts
+ 2. Introduce Early Inactivity Alerts
 
 Monitor periods of customer inactivity and flag customers who remain inactive for extended periods. Customer-service teams could follow up with relevant communication to understand their needs and identify possible service issues.
 
 The bank should test different inactivity thresholds before adopting them, rather than assuming that the average difference observed in this dataset defines an optimal threshold.
 
-# 3. Design Retention Strategies for Different Customer Groups
+ 3. Design Retention Strategies for Different Customer Groups
 
 Because attrition was observed across all income categories, retention strategies should consider customer behaviour and service needs alongside income. The bank should avoid relying on income alone to decide which customers receive retention support.
 
 Further analysis could examine whether transaction frequency, inactivity and other account characteristics jointly help distinguish customers who leave from those who remain.
 
-# 4. Evaluate Retention Initiatives Using Measurable Outcomes
+ 4. Evaluate Retention Initiatives Using Measurable Outcomes
 
 Track the results of retention initiatives using indicators such as subsequent transaction activity, customer retention rate and campaign response rate. Where feasible, use controlled experiments to determine whether an intervention improves retention compared with existing practices.
 
 This would help the bank assess the actual business value of its retention activities rather than relying on assumptions.
 
-# 5. Extend the Analysis with Predictive Modelling
+ 5. Extend the Analysis with Predictive Modelling
 
 The current project uses descriptive analysis to compare attrited and existing customers. A useful next step would be to develop a classification model that estimates the likelihood of customer attrition.
 
